@@ -1,0 +1,11 @@
+# Welcome to the ndl wiki!
+
+ndl is a small programming language made by me, Miguel Arseneault, for the simple joy of programming. My plan is to experiment with various features and concepts to see what works and what doesn't.
+
+One thing which I want to do is try to remove many of the syntactic redundancies plaguing many modern languages. If you look at many software projects across multiple languages, you'll notice that almost all software is written such that indentation correlates with scope, newlines are almost always preceded with semicolons, and that the parentheses around the expression of an if or while statement are useless save for a few niche cases. With this in mind, my aim is to remove the need for any of these redundancies in 99% of cases, which should dramatically improve the expressive power of programmers by removing the burden of stipulating the exact syntax which the compiler/interpreter requires.
+
+Another is to make declarations much more uniform and consistent. For example, every statement which declares a named construct will start with the name, specify what type of statement it is, then give additional declaration details according to what it is. For a variable, one would name it, give its type, then optionally assign it a value. For a function, it would be the same principle except that it would require an arguments list and a statement block.
+
+Finally, I want to make it so that all functions can be called using a uniform and universal syntax. Any function which takes no arguments may be called with or without parentheses, one with a single argument may be called as a unary operator or as a member of another variable with dot-notation. functions which take two arguments may be called as if they were mathematical operators like + or *, and functions which take more than that may chain the function name between as many arguments as the function itself accepts. How useful this ends up being has yet to be determined.
+
+I welcome you to read the code and see how the language works for yourself! Hopefully you'll see potential in it!
